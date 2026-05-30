@@ -26,7 +26,10 @@
 I’m an engineering student in Artificial Intelligence at **ENSIA** (2022–present).  
 I build AI systems that are **efficient, reproducible, and deployable**, with a special interest in **multimodal models**, **reinforcement learning**, and **edge deployment**.
 
-## Interests: Reinforcement Learning · Computer Vision · NLP · Multimodal ML · Optimization/Quantization · Edge AI 
+## Interests: 
+```
+Reinforcement Learning · Computer Vision · NLP · Multimodal ML · Optimization/Quantization · Edge AI
+```
 
 
 ## Projects
